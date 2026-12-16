@@ -69,6 +69,18 @@ Vous pouvez définir les paramètres globaux de votre salle de sport depuis l'in
 
    :::
 
+   **Paramètres d'abonnement GYMAPP**
+
+
+   - _Fixer la date de renouvellement_
+
+   :::success[Remarque]
+      **Option activée** : Le renouvellement conserve la date d'échéance initiale si celui-ci est effectué avant l'expiration de l'abonnement. En cas de renouvellement après expiration, la nouvelle échéance est calculée à partir de la date du renouvellement.
+
+      **Option désactivée** : La date d'échéance est systématiquement décalée d'un jour supplémentaire à chaque renouvellement.
+   :::
+
+
    **Paramètres régionaux**
    - _Pays_
    - _Fuseau horaire_
